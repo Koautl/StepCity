@@ -2,6 +2,28 @@
 
 StepCity is a mobile-first city builder where daily movement becomes **Strides**, a resource used to build and upgrade a persistent town. This repository contains a playable Godot 4 vertical slice, a polished original isometric presentation, production-oriented domain systems, native health foundations, a development API, and the full product blueprint.
 
+![StepCity city view](docs/screenshots/city_ui_v2.png)
+
+<details>
+<summary>More screenshots</summary>
+
+![Building interface](docs/screenshots/build_ui_v2.png)
+![Valley expansion interface](docs/screenshots/expansion_ui_v2.png)
+
+</details>
+
+For a first look: install [Godot 4](https://godotengine.org/download/), open `project.godot`, and press **F6/F5**. No account, wearable, API key, or server is required to try the prototype.
+
+| Area | Status |
+| --- | --- |
+| City building, farming, expansion, and local saves | Playable prototype |
+| Step rewards | Simulated input; economy and tests implemented |
+| Friend visits | Local example city, not live multiplayer |
+| iOS/Android health data | Native service examples; Godot plugins not integrated |
+| Online accounts, cloud saves, and PvP | Not implemented |
+
+**Documentation:** [testing guide](TESTING.md) · [game blueprint](STEP_CITY_GAME_BLUEPRINT.md) · [expansion](EXPANSION_GAMEPLAY.md) · [farming](RURAL_GAMEPLAY.md) · [UI implementation](MODERNIZATION_IMPLEMENTATION.md) · [native health handoff](native/README.md) · [development server](server/README.md)
+
 ## What is playable now
 
 - An animated 16 × 16 isometric valley with four starter parcels, twelve unlockable parcels, cliffs, water, clouds, citizens, foliage, resource bubbles, pan, and zoom.
