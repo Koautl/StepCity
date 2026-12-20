@@ -1,0 +1,39 @@
+.godot/
+# Separate local study project; not part of StepCity.
+core-exam-study/
+
+# Local configuration, credentials, exports, and saves.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.p8
+*.mobileprovision
+*.keystore
+*.jks
+*.sqlite
+*.sqlite3
+*.db
+*.pdf
+*.zip
+*.bak
+*.save
+*.sav
+user_data/
+.import/
+*.import
+export.cfg
+export_presets.cfg
+*.tmp
+*.log
+
+# Platform build outputs
+builds/
+android/build/
+ios/build/
+
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
